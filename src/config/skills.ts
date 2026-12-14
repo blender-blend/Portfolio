@@ -11,48 +11,48 @@ export interface SkillCategory {
 
 export const skillCategories: SkillCategory[] = [
     {
-        title: '3D & Design',
+        title: 'AR / VR & Unity Development',
         skills: [
-            { name: 'Blender', level: 85 },
-            { name: '3D Modeling', level: 80 },
-            { name: 'Canva', level: 75 },
-            { name: 'PBR Materials', level: 70 },
-        ],
-    },
-    {
-        title: 'Game Development',
-        skills: [
-            { name: 'Unity Engine', level: 85 },
-            { name: 'C#', level: 80 },
-            { name: 'Game Design', level: 75 },
-            { name: '2D/3D Animation', level: 70 },
-        ],
-    },
-    {
-        title: 'AR / VR',
-        skills: [
+            { name: 'Unity Engine', level: 88 },
             { name: 'AR Foundation', level: 85 },
-            { name: 'Vuforia', level: 75 },
-            { name: 'WebXR', level: 65 },
-            { name: 'ARKit / ARCore', level: 70 },
+            { name: 'VR / XR Interaction', level: 80 },
+            { name: 'Android APK Deployment', level: 82 },
         ],
     },
     {
-        title: 'Programming',
+        title: '3D Modeling & Technical Art',
         skills: [
+            { name: 'Blender', level: 88 },
+            { name: '3D Modeling & Assets', level: 85 },
+            { name: 'Stylized / NPR Shading', level: 80 },
+            { name: 'Particle Systems & Lighting', level: 78 },
+        ],
+    },
+    {
+        title: 'Programming & Databases',
+        skills: [
+            { name: 'C#', level: 85 },
             { name: 'Python', level: 80 },
+            { name: 'SQL / PL/SQL', level: 78 },
             { name: 'C++', level: 75 },
-            { name: 'C#', level: 80 },
-            { name: 'TypeScript', level: 65 },
         ],
     },
     {
-        title: 'Web & Tools',
+        title: 'Web & UI/UX Design',
         skills: [
-            { name: 'React / Next.js', level: 65 },
-            { name: 'Three.js / R3F', level: 60 },
-            { name: 'Tableau / Power BI', level: 70 },
-            { name: 'Git / GitHub', level: 75 },
+            { name: 'HTML5 & CSS3', level: 85 },
+            { name: 'JavaScript', level: 78 },
+            { name: 'Figma (UI/UX Prototyping)', level: 80 },
+            { name: 'Responsive Web Design', level: 82 },
+        ],
+    },
+    {
+        title: 'Cloud, Data & Tools',
+        skills: [
+            { name: 'Git & GitHub Pages', level: 85 },
+            { name: 'Render.com Deployment', level: 75 },
+            { name: 'Power BI & Tableau', level: 75 },
+            { name: 'VS Code', level: 85 },
         ],
     },
 ];
