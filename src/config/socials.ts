@@ -18,24 +18,7 @@ export const socials: SocialLink[] = [
         icon: 'FaGithub',
         color: '#6e5494',
     },
-    {
-        name: 'Instagram',
-        url: 'https://instagram.com/haripriya',
-        icon: 'FaInstagram',
-        color: '#E4405F',
-    },
-    {
-        name: 'YouTube',
-        url: 'https://youtube.com/@haripriya',
-        icon: 'FaYoutube',
-        color: '#FF0000',
-    },
-    {
-        name: 'Threads',
-        url: 'https://threads.net/@haripriya',
-        icon: 'FaThreads',
-        color: '#000000',
-    },
+   
     {
         name: 'Email',
         url: 'mailto:haripriyak234@gmail.com',
