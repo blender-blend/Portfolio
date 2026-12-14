@@ -11,5 +11,5 @@ export const navItems: NavItem[] = [
     { label: 'Projects', href: '/projects', shortLabel: 'Work' },
     { label: 'Skills', href: '/skills', shortLabel: 'Skills' },
     { label: 'Contact', href: '/contact', shortLabel: 'Contact' },
-    { label: 'Coding', href: '/coding', shortLabel: 'Code' },
+   
 ];
