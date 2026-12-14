@@ -13,71 +13,63 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    id: 'qr-phishing-scanner',
+    title: 'QR Phishing Scanner (Unity + ML)',
+    description:
+      'Mobile security scanner built in Unity with a Figma-designed HUD and C# camera controllers, connected to a machine learning classification backend deployed on Render.com to detect malicious QR codes in real time.',
+    tech: ['Unity', 'C#', 'Python (ML)', 'Figma', 'Render.com'],
+    category: 'unity',
+    thumbnail: '/projects/qr-scanner.jpg',
+    platform: 'Android APK',
+  },
+  {
+    id: 'blend-bridge',
+    title: 'BlendBridge — 3D E-Learning Platform',
+    description:
+      'Interactive web learning platform bridging 3D design workflows in Blender with structured web modules, responsive layouts, and clean UI navigation.',
+    tech: ['HTML5', 'CSS3', 'JavaScript', 'Blender', 'GitHub Pages'],
+    category: 'webgl',
+    thumbnail: '/projects/blendbridge.jpg',
+    demoUrl: 'https://blender-blend.github.io/blender-blend/',
+    repoUrl: 'https://github.com/blender-blend/blender-blend',
+    platform: 'Web',
+  },
+  {
+    id: 'vr-cloth-simulation',
+    title: 'VR Cloth Pickup & Physics Simulation',
+    description:
+      'Interactive Virtual Reality simulation in Unity modeling realistic cloth pickup and object manipulation from ground surfaces using custom-modeled Blender assets.',
+    tech: ['Unity', 'VR / XR', 'C#', 'Blender'],
+    category: 'unity',
+    thumbnail: '/projects/vr-cloth.jpg',
+    platform: 'VR Headset / Desktop',
+  },
+  {
+    id: 'stylized-ghibli-shader',
+    title: 'Stylized 2D / Ghibli-Inspired 3D Scene',
+    description:
+      'Non-photorealistic (NPR) 3D environment created in Blender featuring custom cel-shaded shader node trees, stylized shadow falloff, and atmospheric particle systems.',
+    tech: ['Blender', 'Shader Nodes', 'Particle Systems', 'NPR Lighting'],
+    category: 'blender',
+    thumbnail: '/projects/ghibli-scene.jpg',
+    platform: 'Desktop',
+  },
+  {
     id: 'ar-shopping',
     title: 'AR Shopping Assistance',
     description:
-      'An augmented reality shopping assistant built with Unity and AR Foundation. Users can visualize furniture and products in their real-world environment before purchasing.',
+      'Augmented reality shopping assistant built with Unity and AR Foundation allowing users to place and visualize 3D products in their real-world space before purchasing.',
     tech: ['Unity', 'AR Foundation', 'C#', 'Blender'],
     category: 'ar',
     thumbnail: '/projects/ar-shopping.jpg',
     platform: 'Android / iOS',
   },
-  {
-    id: 'water-level',
-    title: 'Water Level Identifier',
-    description:
-      'IoT-based water level monitoring system using Arduino and water level sensors. Real-time data visualization and alerts for overflow prevention.',
-    tech: ['Arduino', 'C++', 'Sensors', 'IoT'],
-    category: 'other',
-    thumbnail: '/projects/water-level.jpg',
-    platform: 'Embedded / IoT',
-  },
-  {
-    id: '3d-environment',
-    title: '3D Environment Design',
-    description:
-      'Photorealistic 3D environment created in Blender with PBR materials, volumetric lighting, and optimized for real-time rendering in Unity.',
-    tech: ['Blender', 'Unity', 'PBR', 'HDRI'],
-    category: 'blender',
-    thumbnail: '/projects/3d-env.jpg',
-    platform: 'Desktop',
-  },
-  {
-    id: 'ar-marker-demo',
-    title: 'AR Marker Detection App',
-    description:
-      'Marker-based AR experience that detects printed patterns and overlays interactive 3D models with animations and sound effects.',
-    tech: ['Unity', 'Vuforia', 'C#', 'Blender'],
-    category: 'ar',
-    thumbnail: '/projects/ar-marker.jpg',
-    platform: 'Android',
-  },
-  {
-    id: 'webgl-showcase',
-    title: 'WebGL Interactive Gallery',
-    description:
-      'A browser-based 3D gallery showcasing artwork and models using Three.js and react-three-fiber with orbit controls and lighting effects.',
-    tech: ['Three.js', 'React', 'WebGL', 'GLSL'],
-    category: 'webgl',
-    thumbnail: '/projects/webgl-gallery.jpg',
-    platform: 'Web',
-  },
-  {
-    id: 'unity-platformer',
-    title: 'Unity 2D Platformer',
-    description:
-      'A fun 2D platformer game with custom physics, sprite animations, and level design. Features multiple levels with increasing difficulty.',
-    tech: ['Unity', 'C#', '2D Animation', 'Tilemap'],
-    category: 'unity',
-    thumbnail: '/projects/platformer.jpg',
-    platform: 'Desktop / Mobile',
-  },
 ];
 
 export const categories = [
   { key: 'all', label: 'All' },
-  { key: 'unity', label: 'Unity' },
+  { key: 'unity', label: 'Unity & VR' },
   { key: 'ar', label: 'AR' },
   { key: 'blender', label: 'Blender' },
-  { key: 'webgl', label: 'WebGL' },
+  { key: 'webgl', label: 'Web' },
 ] as const;
